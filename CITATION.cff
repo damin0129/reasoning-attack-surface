@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this artifact, please cite the paper below."
 title: "Reasoning as an Attack Surface in Safety-Aligned Large Language Models — Artifact"
 type: software
+doi: "10.5281/zenodo.25691708"
 license:
   - MIT
   - CC-BY-4.0

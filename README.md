@@ -1,5 +1,7 @@
 # Reasoning as an Attack Surface in Safety-Aligned Large Language Models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25691708.svg)](https://doi.org/10.5281/zenodo.25691708)
+
 Code, prompts, and labels for the HICSS 2027 paper:
 
 > Damin Kim, Dongho Kim, Jiho Shin, Jaeho Hwang, Minseon Kwon, Moohong Min.
@@ -113,7 +115,9 @@ the paper's ethical commitments (§7.4).
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff).
+Please cite the paper; see [`CITATION.cff`](CITATION.cff).
+The artifact is archived on Zenodo: [10.5281/zenodo.25691708](https://doi.org/10.5281/zenodo.25691708)
+(all versions; v1.0.0 is [10.5281/zenodo.25691709](https://doi.org/10.5281/zenodo.25691709)).
 
 ## Acknowledgments
 
