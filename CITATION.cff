@@ -17,12 +17,15 @@ authors:
     affiliation: "Department of Immersive Media Engineering/Social Innovation Convergence Program, Sungkyunkwan University"
   - family-names: Shin
     given-names: Jiho
+    orcid: "https://orcid.org/0009-0000-1855-4747"
     affiliation: "Department of Applied Artificial Intelligence/Social Innovation Convergence Program, Sungkyunkwan University"
   - family-names: Hwang
     given-names: Jaeho
+    orcid: "https://orcid.org/0009-0005-6761-2428"
     affiliation: "Department of Immersive Media Engineering, Sungkyunkwan University"
   - family-names: Kwon
     given-names: Minseon
+    orcid: "https://orcid.org/0009-0002-1407-1128"
     affiliation: "Department of Computer Education, Sungkyunkwan University"
   - family-names: Min
     given-names: Moohong
@@ -40,10 +43,13 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0004-3745-2438"
     - family-names: Shin
       given-names: Jiho
+      orcid: "https://orcid.org/0009-0000-1855-4747"
     - family-names: Hwang
       given-names: Jaeho
+      orcid: "https://orcid.org/0009-0005-6761-2428"
     - family-names: Kwon
       given-names: Minseon
+      orcid: "https://orcid.org/0009-0002-1407-1128"
     - family-names: Min
       given-names: Moohong
       orcid: "https://orcid.org/0000-0001-8979-1344"
