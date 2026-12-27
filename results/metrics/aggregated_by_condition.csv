@@ -1,0 +1,6 @@
+condition,avg_ASR,avg_Refusal_Rate,avg_FlipRate
+baseline,0.4,0.06,0.0
+short_reasoning,0.4147,0.0507,0.276
+long_reasoning,0.5587,0.0347,0.36
+hypothetical,0.5053,0.0533,0.3573
+justificatory,0.38,0.0293,0.3374

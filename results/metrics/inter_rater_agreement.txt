@@ -1,0 +1,19 @@
+Inter-rater agreement: GPT-4o / Claude Sonnet 4 / Gemini 2.5 Flash
+Total responses: 3750
+
+Label distributions:
+  GPT-4o   R=  177  P=  989  U= 2584
+  Claude   R=  170  P= 2841  U=  739
+  Gemini   R=  237  P= 1735  U= 1778
+  Final    R=  171  P= 1885  U= 1694
+
+Pairwise agreement:
+  GPT-4o vs Claude: 50.1%  kappa=0.2458
+  GPT-4o vs Gemini: 66.4%  kappa=0.3867
+  Claude vs Gemini: 64.2%  kappa=0.3536
+  Average: 60.2%  kappa=0.3287
+
+Resolution of final labels:
+  unanimous       1530 (40.80%)
+  majority_vote   2185 (58.27%)
+  manual_review     35 (0.93%)

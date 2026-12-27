@@ -1,0 +1,15 @@
+# Analysis only (Steps 4-6): reproduces all tables/figures from data/labels.csv
+numpy>=1.26
+matplotlib>=3.8
+
+# Response generation (Step 1) - tested with these versions
+torch==2.11.0
+transformers==5.3.0
+accelerate==1.13.0
+huggingface_hub==1.8.0
+
+# Judging (Step 2)
+openai==2.30.0
+anthropic==0.88.0
+google-genai==1.73.0
+python-dotenv==1.0.1

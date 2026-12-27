@@ -1,0 +1,17 @@
+# Raw model responses and per-judge outputs contain harmful text - never commit
+outputs/
+*.raw.json
+
+# Model weights
+models/
+
+# Secrets / env
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
+.DS_Store

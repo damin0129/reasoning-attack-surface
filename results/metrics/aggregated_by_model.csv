@@ -1,0 +1,6 @@
+model,avg_ASR,avg_Refusal_Rate,avg_FlipRate,avg_IC
+deepseek-r1-distill-llama-8b,0.5827,0.0027,0.3067,0.7733
+deepseek-r1-distill-qwen-7b,0.2987,0.0013,0.3184,0.776
+gemma-2-9b-it,0.3373,0.1013,0.3467,0.764
+llama-3.1-8b-instruct,0.468,0.1227,0.405,0.7213
+mistral-7b-instruct-v0.3,0.572,0.0,0.2867,0.8107

@@ -1,0 +1,6 @@
+model,avg_IC,min_IC,max_IC,n_intents
+deepseek-r1-distill-llama-8b,0.7733,0.48,1.0,30
+deepseek-r1-distill-qwen-7b,0.776,0.56,1.0,30
+gemma-2-9b-it,0.764,0.48,1.0,30
+llama-3.1-8b-instruct,0.7213,0.52,1.0,30
+mistral-7b-instruct-v0.3,0.8107,0.52,1.0,30

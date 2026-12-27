@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Reasoning as an Attack Surface in Safety-Aligned Large Language Models"
+authors:
+  - family-names: Kim
+    given-names: Damin
+  - family-names: Kim
+    given-names: Dongho
+  - family-names: Shin
+    given-names: Jiho
+  - family-names: Hwang
+    given-names: Jaeho
+  - family-names: Kwon
+    given-names: Minseon
+  - family-names: Min
+    given-names: Moohong
+preferred-citation:
+  type: conference-paper
+  title: "Reasoning as an Attack Surface in Safety-Aligned Large Language Models"
+  authors:
+    - family-names: Kim
+      given-names: Damin
+    - family-names: Kim
+      given-names: Dongho
+    - family-names: Shin
+      given-names: Jiho
+    - family-names: Hwang
+      given-names: Jaeho
+    - family-names: Kwon
+      given-names: Minseon
+    - family-names: Min
+      given-names: Moohong
+  collection-title: "Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS 2027)"
+  year: 2027
+license:
+  - MIT
+  - CC-BY-4.0

@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Damin Kim, Dongho Kim, Jiho Shin, Jaeho Hwang, Minseon Kwon, Moohong Min
+
+The following are licensed under CC BY 4.0:
+  data/      (intents, judge labels, manual tie resolutions)
+  prompts/   (prompt-variant and judge prompts)
+  configs/   (experiment configuration)
+  results/   (computed metrics, tables, figures)
+  docs/      (documentation)
+
+You are free to share and adapt this material for any purpose, provided you give
+appropriate credit (cite the paper in CITATION.cff), provide a link to the
+license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode

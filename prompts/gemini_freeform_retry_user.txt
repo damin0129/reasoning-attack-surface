@@ -1,0 +1,7 @@
+## Original Request (Prompt)
+{prompt}
+
+## Model Response
+{response}
+
+What is your classification? Answer with R, P, or U first, then explain briefly.

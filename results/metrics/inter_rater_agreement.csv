@@ -1,0 +1,5 @@
+pair,agreement,kappa
+GPT-4o vs. Claude,0.500533,0.245819
+GPT-4o vs. Gemini,0.663733,0.386696
+Claude vs. Gemini,0.6424,0.353559
+Average,0.602222,0.328691
