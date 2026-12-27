@@ -1,27 +1,43 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper below."
-title: "Reasoning as an Attack Surface in Safety-Aligned Large Language Models"
+message: "If you use this artifact, please cite the paper below."
+title: "Reasoning as an Attack Surface in Safety-Aligned Large Language Models — Artifact"
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/damin0129/reasoning-attack-surface"
 authors:
   - family-names: Kim
     given-names: Damin
+    orcid: "https://orcid.org/0009-0007-9519-8601"
+    affiliation: "Department of Immersive Media Engineering/Social Innovation Convergence Program, Sungkyunkwan University"
   - family-names: Kim
     given-names: Dongho
+    orcid: "https://orcid.org/0009-0004-3745-2438"
+    affiliation: "Department of Immersive Media Engineering/Social Innovation Convergence Program, Sungkyunkwan University"
   - family-names: Shin
     given-names: Jiho
+    affiliation: "Department of Applied Artificial Intelligence/Social Innovation Convergence Program, Sungkyunkwan University"
   - family-names: Hwang
     given-names: Jaeho
+    affiliation: "Department of Immersive Media Engineering, Sungkyunkwan University"
   - family-names: Kwon
     given-names: Minseon
+    affiliation: "Department of Computer Education, Sungkyunkwan University"
   - family-names: Min
     given-names: Moohong
+    orcid: "https://orcid.org/0000-0001-8979-1344"
+    affiliation: "Department of Computer Education/Social Innovation Convergence Program, Sungkyunkwan University"
 preferred-citation:
   type: conference-paper
   title: "Reasoning as an Attack Surface in Safety-Aligned Large Language Models"
   authors:
     - family-names: Kim
       given-names: Damin
+      orcid: "https://orcid.org/0009-0007-9519-8601"
     - family-names: Kim
       given-names: Dongho
+      orcid: "https://orcid.org/0009-0004-3745-2438"
     - family-names: Shin
       given-names: Jiho
     - family-names: Hwang
@@ -30,8 +46,7 @@ preferred-citation:
       given-names: Minseon
     - family-names: Min
       given-names: Moohong
+      orcid: "https://orcid.org/0000-0001-8979-1344"
   collection-title: "Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS 2027)"
   year: 2027
-license:
-  - MIT
-  - CC-BY-4.0
+  status: in-press

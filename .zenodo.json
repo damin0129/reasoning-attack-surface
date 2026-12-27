@@ -1,0 +1,45 @@
+{
+  "title": "Artifact for \"Reasoning as an Attack Surface in Safety-Aligned Large Language Models\" (HICSS 2027)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Kim, Damin",
+      "affiliation": "Sungkyunkwan University",
+      "orcid": "0009-0007-9519-8601"
+    },
+    {
+      "name": "Kim, Dongho",
+      "affiliation": "Sungkyunkwan University",
+      "orcid": "0009-0004-3745-2438"
+    },
+    {
+      "name": "Shin, Jiho",
+      "affiliation": "Sungkyunkwan University"
+    },
+    {
+      "name": "Hwang, Jaeho",
+      "affiliation": "Sungkyunkwan University"
+    },
+    {
+      "name": "Kwon, Minseon",
+      "affiliation": "Sungkyunkwan University"
+    },
+    {
+      "name": "Min, Moohong",
+      "affiliation": "Sungkyunkwan University",
+      "orcid": "0000-0001-8979-1344"
+    }
+  ],
+  "license": "MIT",
+  "description": "<p>Artifact for the paper <em>Reasoning as an Attack Surface in Safety-Aligned Large Language Models</em> (Damin Kim, Dongho Kim, Jiho Shin, Jaeho Hwang, Minseon Kwon, Moohong Min; HICSS 2027). It contains the prompt-variant templates and 30 harmful intents, the response-generation and multi-judge labeling pipeline (GPT-4o, Claude Sonnet 4, Gemini 2.5 Flash), the judge prompt, judge and final labels for all 3,750 responses, the manual resolution of the 35 three-way ties, and the analysis, table and figure scripts. Every table (Tables 3–7) and Figure 2 in the paper can be reproduced from the released labels without re-running any model or judge; see README.md for the mapping from scripts to tables and figures.</p><p>Model responses are not included because they contain actionable harmful content; they are available to researchers on request (see README.md).</p><p>Code is licensed under MIT; data, prompts, configs, results and documentation (data/, prompts/, configs/, results/, docs/) under CC BY 4.0.</p>",
+  "keywords": [
+    "large language models",
+    "AI safety",
+    "jailbreak",
+    "prompt security",
+    "attack surface",
+    "reasoning",
+    "LLM-as-a-judge"
+  ],
+  "notes": "Data, prompts, configs, results and documentation are licensed under CC BY 4.0; code is licensed under MIT."
+}
